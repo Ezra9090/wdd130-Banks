@@ -5,17 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Learn basketball basics, explore NBA teams, and understand basketball rules and statistics.">
     <title>Know Ball | Basketball Basics</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
+        <img class="logo" src="logo.png" alt="Know Ball logo" width="80" height="80">
         <h1>Know Ball</h1>
         <p>Your guide to understanding basketball.</p>
 
         <nav aria-label="Main navigation">
             <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#teams">Teams and Players</a></li>
-                <li><a href="#rules">Rules and Lingo</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="teams.html">Teams and Players</a></li>
+                <li><a href="rules.html">Rules and Lingo</a></li>
             </ul>
         </nav>
     </header>
@@ -40,10 +42,10 @@
             </p>
 
             <ul>
-                <li><a href="#teams">Explore NBA teams</a></li>
-                <li><a href="#positions">Learn the player positions</a></li>
-                <li><a href="#rules">Understand basketball rules</a></li>
-                <li><a href="#statistics">Learn basketball statistics</a></li>
+                <li><a href="teams.html">Explore NBA teams</a></li>
+                <li><a href="teams.html#positions">Learn the player positions</a></li>
+                <li><a href="rules.html">Understand basketball rules</a></li>
+                <li><a href="rules.html#statistics">Learn basketball statistics</a></li>
             </ul>
 
             <section>
@@ -62,352 +64,46 @@
             </section>
         </section>
 
-        <hr>
+        <!-- Teaser for the Teams and Players page (image links to that page) -->
+        <section class="teaser">
+            <a class="teaser-img" href="teams.html" tabindex="-1" aria-hidden="true">
+                <img src="player.svg" alt="" width="144" height="144">
+            </a>
 
-        <section id="teams">
-            <h2>Teams and Players</h2>
-
-            <p>
-                Basketball teams are made up of players with different
-                positions and responsibilities. Each player contributes
-                through scoring, passing, rebounding, defense, and teamwork.
-            </p>
-
-            <p>
-                Explore the teams below to learn about their history,
-                championships, players, and performance on their official
-                NBA pages.
-            </p>
-
-            <section id="positions">
-                <h3>The Five Player Positions</h3>
-
-                <dl>
-                    <dt>Point Guard</dt>
-                    <dd>
-                        Usually directs the offense, handles the ball,
-                        and creates scoring opportunities for teammates.
-                    </dd>
-
-                    <dt>Shooting Guard</dt>
-                    <dd>
-                        Often focuses on scoring, outside shooting,
-                        and defending opposing guards.
-                    </dd>
-
-                    <dt>Small Forward</dt>
-                    <dd>
-                        A versatile player who contributes through
-                        scoring, rebounding, and defense.
-                    </dd>
-
-                    <dt>Power Forward</dt>
-                    <dd>
-                        Often plays near the basket and contributes
-                        through rebounding, inside scoring, and defense.
-                    </dd>
-
-                    <dt>Center</dt>
-                    <dd>
-                        Usually plays closest to the basket, protects
-                        the rim, collects rebounds, and scores inside.
-                    </dd>
-                </dl>
-            </section>
-
-            <section>
-                <h3>Atlantic Division</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612738/celtics">
-                            Boston Celtics
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612751/nets">
-                            Brooklyn Nets
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612752/knicks">
-                            New York Knicks
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612755/sixers">
-                            Philadelphia 76ers
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612761/raptors">
-                            Toronto Raptors
-                        </a>
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h3>Central Division</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612741/bulls">
-                            Chicago Bulls
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612739/cavaliers">
-                            Cleveland Cavaliers
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612765/pistons">
-                            Detroit Pistons
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612754/pacers">
-                            Indiana Pacers
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612749/bucks">
-                            Milwaukee Bucks
-                        </a>
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h3>Southeast Division</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612737/hawks">
-                            Atlanta Hawks
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612766/hornets">
-                            Charlotte Hornets
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612748/heat">
-                            Miami Heat
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612753/magic">
-                            Orlando Magic
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612764/wizards">
-                            Washington Wizards
-                        </a>
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h3>Northwest Division</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612743/nuggets">
-                            Denver Nuggets
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612750/timberwolves">
-                            Minnesota Timberwolves
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612760/thunder">
-                            Oklahoma City Thunder
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612757/blazers">
-                            Portland Trail Blazers
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612762/jazz">
-                            Utah Jazz
-                        </a>
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h3>Pacific Division</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612744/warriors">
-                            Golden State Warriors
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612746/clippers">
-                            LA Clippers
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612747/lakers">
-                            Los Angeles Lakers
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612756/suns">
-                            Phoenix Suns
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612758/kings">
-                            Sacramento Kings
-                        </a>
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h3>Southwest Division</h3>
-
-                <ul>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612742/mavericks">
-                            Dallas Mavericks
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612745/rockets">
-                            Houston Rockets
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612763/grizzlies">
-                            Memphis Grizzlies
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612740/pelicans">
-                            New Orleans Pelicans
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.nba.com/team/1610612759/spurs">
-                            San Antonio Spurs
-                        </a>
-                    </li>
-                </ul>
-            </section>
+            <div class="teaser-text">
+                <h2>Teams and Players</h2>
+                <p>
+                    Basketball teams are made up of players with different
+                    positions and responsibilities. Each player contributes
+                    through scoring, passing, rebounding, defense, and
+                    teamwork.
+                </p>
+                <a class="btn" href="teams.html">Explore teams and players</a>
+            </div>
         </section>
 
-        <hr>
+        <!-- Teaser for the Rules and Lingo page (image links to that page) -->
+        <section class="teaser">
+            <a class="teaser-img" href="rules.html" tabindex="-1" aria-hidden="true">
+                <img src="whistle.svg" alt="" width="144" height="144">
+            </a>
 
-        <section id="rules">
-            <h2>Rules and Lingo</h2>
-
-            <section>
-                <h3>Basketball Rules</h3>
-
+            <div class="teaser-text">
+                <h2>Rules and Lingo</h2>
                 <p>
                     The objective of basketball is to score more points
-                    than the opposing team before the game ends. Players
-                    move the ball by dribbling or passing and try to score
-                    by shooting it through the hoop.
+                    than the opposing team before the game ends. Learn how
+                    scoring works, what fouls are, and the statistics
+                    everyone talks about.
                 </p>
-
-                <p>
-                    A regular basketball game is divided into periods
-                    called quarters.
-                </p>
-
-                <h4>How Scoring Works</h4>
-
-                <ul>
-                    <li>
-                        <strong>One point:</strong>
-                        A successful free throw.
-                    </li>
-                    <li>
-                        <strong>Two points:</strong>
-                        A successful shot from inside the three-point line.
-                    </li>
-                    <li>
-                        <strong>Three points:</strong>
-                        A successful shot from behind the three-point line.
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h3>Common Fouls</h3>
-
-                <p>
-                    A foul occurs when a player breaks a rule through
-                    illegal physical contact or unsportsmanlike behavior.
-                    Common fouls include:
-                </p>
-
-                <ul>
-                    <li>Pushing an opponent</li>
-                    <li>Hitting or slapping another player</li>
-                    <li>Holding an opponent</li>
-                    <li>Blocking illegally</li>
-                    <li>Charging into a defender</li>
-                    <li>Reaching in and making illegal contact</li>
-                </ul>
-
-                <p>
-                    Players who are fouled while shooting may receive
-                    free throws. If a player commits too many fouls,
-                    they may be removed from the game.
-                </p>
-            </section>
-
-            <section id="statistics">
-                <h3>Important Basketball Statistics</h3>
-
-                <dl>
-                    <dt>Points</dt>
-                    <dd>The number of points a player scores.</dd>
-
-                    <dt>Assists</dt>
-                    <dd>Passes that directly lead to a basket.</dd>
-
-                    <dt>Rebounds</dt>
-                    <dd>Recovering the ball after a missed shot.</dd>
-
-                    <dt>Steals</dt>
-                    <dd>Taking the ball away from the opposing team.</dd>
-
-                    <dt>Blocks</dt>
-                    <dd>Stopping an opponent's shot.</dd>
-
-                    <dt>Turnovers</dt>
-                    <dd>Losing possession of the ball.</dd>
-
-                    <dt>Field-Goal Percentage</dt>
-                    <dd>The percentage of field-goal attempts a player makes.</dd>
-                </dl>
-
-                <p>
-                    Understanding these rules and statistics makes
-                    basketball easier and more exciting to watch.
-                </p>
-            </section>
+                <a class="btn" href="rules.html">Learn the rules and lingo</a>
+            </div>
         </section>
     </main>
 
     <footer>
         <p>Know Ball | Basketball Basics</p>
-        <a href="#home">Back to top</a>
+        <a href="#top">Back to top</a>
     </footer>
 </body>
 </html>

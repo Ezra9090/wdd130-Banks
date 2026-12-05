@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Basketball jersey">
+  <!-- jersey body -->
+  <path d="M52 12 L66 12 C66 34 94 34 94 12 L108 12 C112 38 124 52 128 58 L128 142 Q128 150 120 150 L40 150 Q32 150 32 142 L32 58 C36 52 48 38 52 12 Z"
+        fill="#172B4D" stroke="#E87524" stroke-width="5" stroke-linejoin="round"/>
+  <!-- neckline trim -->
+  <path d="M66 12 C66 34 94 34 94 12" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- basketball on the chest -->
+  <circle cx="80" cy="96" r="26" fill="#E87524" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M80 70 V122 M54 96 H106" stroke="#172B4D" stroke-width="3" fill="none"/>
+  <path d="M63 77 C74 88 74 104 63 115 M97 77 C86 88 86 104 97 115" stroke="#172B4D" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,423 @@
+/* ==========================================================
+   Know Ball | Basketball Basics
+   styles.css - Home page styles
+   Colors and fonts come from the Style Guide in the site plan.
+   ========================================================== */
+
+/* Fonts: Anton (headings) and Roboto (paragraphs) */
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;700&display=swap");
+
+/* ---------- Style guide variables ---------- */
+:root {
+  --primary: #E87524;      /* orange */
+  --secondary: #172B4D;    /* navy */
+  --accent-1: #FFFFFF;     /* white */
+  --accent-2: #E8EDF2;     /* light gray-blue */
+
+  --font-heading: "Anton", Impact, "Arial Narrow", sans-serif;
+  --font-body: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--secondary);
+  background-color: var(--accent-2);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 400; /* Anton only has one weight */
+  line-height: 1.15;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--secondary);
+  text-decoration-color: var(--primary);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 4px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* ---------- Header ---------- */
+/* Mobile first: logo + title on top, navigation underneath */
+header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "logo title"
+    "logo tagline"
+    "nav  nav";
+  align-items: center;
+  padding: 1rem;
+  color: var(--accent-1);
+  background-color: var(--secondary);
+  border-bottom: 6px solid var(--primary);
+}
+
+/* Optional logo: <img class="logo" src="..." alt="Know Ball logo"> */
+header .logo {
+  grid-area: logo;
+  width: 4rem;
+  height: 4rem;
+  margin-right: 1rem;
+  object-fit: contain;
+}
+
+header h1 {
+  grid-area: title;
+  align-self: end;
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 3.25rem);
+  color: var(--accent-1);
+}
+
+header > p {
+  grid-area: tagline;
+  align-self: start;
+  margin: 0;
+  color: var(--accent-2);
+}
+
+/* ---------- Navigation ---------- */
+header nav {
+  grid-area: nav;
+  margin-top: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.6rem 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--accent-1);
+  border: 2px solid var(--primary);
+  border-radius: 999px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav a[aria-current="page"] {
+  color: var(--secondary);
+  background-color: var(--primary);
+}
+
+nav a:focus-visible {
+  outline-color: var(--accent-1);
+}
+
+/* ---------- Main content area ---------- */
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+}
+
+/* Space between the stacked sections on the page */
+main > * + * {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Home section ---------- */
+/* #home and the teaser cards share the same white card look */
+#home,
+.teaser {
+  padding: 1.5rem 1.25rem;
+  background-color: var(--accent-1);
+  border-top: 8px solid var(--primary);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(23, 43, 77, 0.15);
+}
+
+#home h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.75rem;
+  font-size: clamp(1.75rem, 6vw, 2.75rem);
+  position: relative;
+}
+
+/* Orange bar under the welcome heading */
+#home h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 4rem;
+  height: 4px;
+  background-color: var(--primary);
+}
+
+#home > p {
+  max-width: 65ch;
+  font-size: 1.0625rem;
+}
+
+/* Quick links to the other sections, styled as buttons */
+#home > ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+#home > ul a {
+  display: block;
+  padding: 0.85rem 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: var(--secondary);
+  background-color: var(--primary);
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+#home > ul a:hover,
+#home > ul a:focus-visible {
+  color: var(--accent-1);
+  background-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* Recent Game Scores and Statistics callout */
+#home > section {
+  margin-top: 2rem;
+  padding: 1.25rem 1.25rem 1.5rem;
+  background-color: var(--accent-2);
+  border-left: 6px solid var(--primary);
+  border-radius: 0 8px 8px 0;
+}
+
+#home > section h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+}
+
+#home > section p {
+  margin: 0 0 1rem;
+}
+
+#home > section p:last-child {
+  margin-bottom: 0;
+}
+
+#home > section p a {
+  display: inline-block;
+  padding: 0.7rem 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--accent-1);
+  background-color: var(--secondary);
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+#home > section p a:hover,
+#home > section p a:focus-visible {
+  color: var(--secondary);
+  background-color: var(--primary);
+}
+
+/* ---------- Teaser cards (link to the two child pages) ---------- */
+.teaser {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: center;
+  text-align: center;
+}
+
+.teaser-img {
+  display: block;
+  width: 9rem;
+  height: 9rem;
+  padding: 0.75rem;
+  background-color: var(--accent-2);
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.teaser-img:hover {
+  transform: scale(1.05);
+}
+
+.teaser-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.teaser h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.teaser p {
+  max-width: 65ch;
+  margin: 0 0 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--secondary);
+  background-color: var(--primary);
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  color: var(--accent-1);
+  background-color: var(--secondary);
+}
+
+/* ---------- Placeholder boxes (child pages not built yet) ---------- */
+.placeholder {
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background-color: var(--accent-1);
+  border: 3px dashed var(--primary);
+  border-radius: 12px;
+}
+
+.placeholder h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.placeholder p {
+  max-width: 50ch;
+  margin: 0 auto;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  margin-top: 2rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--accent-1);
+  background-color: var(--secondary);
+  border-top: 6px solid var(--primary);
+}
+
+footer p {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+footer a {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ---------- Larger screens (tablet and up) ---------- */
+@media (min-width: 48em) {
+  /* Logo and title on the left, navigation on the right (matches wireframe) */
+  header {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "logo title   nav"
+      "logo tagline nav";
+    padding: 1.25rem 2rem;
+  }
+
+  header .logo {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  header nav {
+    align-self: center;
+    margin-top: 0;
+    margin-left: 1.5rem;
+  }
+
+  main {
+    padding: 2.5rem 2rem 3rem;
+  }
+
+  #home {
+    padding: 2.5rem;
+  }
+
+  #home > ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Teaser: image on the left, text on the right */
+  .teaser {
+    grid-template-columns: 9rem 1fr;
+    gap: 2rem;
+    align-items: center;
+    justify-items: start;
+    padding: 2rem 2.5rem;
+    text-align: left;
+  }
+
+  .placeholder {
+    padding: 2.5rem;
+  }
+}
+
+/* ---------- Respect reduced-motion settings ---------- */
+@media (prefers-reduced-motion: reduce) {
+  nav a,
+  #home > ul a,
+  #home > section p a,
+  .teaser-img,
+  .btn {
+    transition: none;
+  }
+
+  #home > ul a:hover,
+  #home > ul a:focus-visible,
+  .teaser-img:hover {
+    transform: none;
+  }
+}

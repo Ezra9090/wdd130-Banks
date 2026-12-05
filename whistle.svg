@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Referee whistle">
+  <!-- lanyard ring -->
+  <circle cx="112" cy="42" r="12" fill="none" stroke="#172B4D" stroke-width="6"/>
+  <!-- mouthpiece -->
+  <path d="M14 82 H82 V112 H24 Q14 112 14 102 Z" fill="#172B4D"/>
+  <rect x="14" y="82" width="68" height="8" fill="#E87524"/>
+  <!-- round chamber -->
+  <circle cx="106" cy="98" r="38" fill="#E87524" stroke="#172B4D" stroke-width="6"/>
+  <!-- sound slot on top -->
+  <path d="M90 62 L116 62 L112 72 L94 72 Z" fill="#172B4D"/>
+  <!-- pea hole -->
+  <circle cx="106" cy="100" r="10" fill="#FFFFFF" stroke="#172B4D" stroke-width="4"/>
+</svg>
