@@ -334,6 +334,10 @@ main > * + * {
   margin: 0 auto;
 }
 
+.placeholder ul {
+  text-align: left;
+}
+
 /* ---------- Footer ---------- */
 footer {
   margin-top: 2rem;
